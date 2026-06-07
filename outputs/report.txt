@@ -1,0 +1,27 @@
+========================================
+PLAGIARISM DETECTION REPORT
+========================================
+
+Similarity Score: 78.95%
+
+Risk Level: HIGH
+
+Matched Phrases: 15
+
+Detected Matches:
+----------------------------------------
+1. data structures and
+2. for pattern matching
+3. hashing improves search
+4. algorithm is useful
+5. algorithms are important
+6. structures and algorithms
+7. important for software
+8. matching hashing improves
+9. improves search efficiency
+10. useful for pattern
+11. is useful for
+12. pattern matching hashing
+13. and algorithms are
+14. are important for
+15. for software engineering

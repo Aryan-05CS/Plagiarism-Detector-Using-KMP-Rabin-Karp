@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Plagiarism Report</title>
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📊 Plagiarism Detection Report</h1>
+
+<div class="score-card">
+
+<h2>{{ similarity }}%</h2>
+
+<p>Similarity Score</p>
+
+</div>
+
+<div class="progress">
+
+<div class="progress-fill"
+
+style="
+width:{{ similarity }}%;
+
+background:
+{% if risk == 'LOW' %}
+#4CAF50
+{% elif risk == 'MEDIUM' %}
+#FF9800
+{% else %}
+#F44336
+{% endif %};
+">
+
+</div>
+
+</div>
+
+{% if risk == "LOW" %}
+
+<div class="risk low-risk">
+🟢 LOW RISK
+</div>
+
+{% elif risk == "MEDIUM" %}
+
+<div class="risk medium-risk">
+🟠 MEDIUM RISK
+</div>
+
+{% else %}
+
+<div class="risk high-risk">
+🔴 HIGH RISK
+</div>
+
+{% endif %}
+
+<div class="stats">
+
+<div class="card">
+
+<h2>{{ original_words }}</h2>
+
+<p>Original Words</p>
+
+</div>
+
+<div class="card">
+
+<h2>{{ submitted_words }}</h2>
+
+<p>Submitted Words</p>
+
+</div>
+
+<div class="card">
+
+<h2>{{ total_matches }}</h2>
+
+<p>Matched Phrases</p>
+
+</div>
+
+</div>
+
+<div class="matches">
+
+<h2>
+🔍 Top Matches
+</h2>
+
+<ul>
+
+{% for match in matches %}
+
+<li>{{ match }}</li>
+
+{% endfor %}
+
+</ul>
+
+</div>
+
+<div class="button-area">
+
+<a href="/">
+
+<button class="btn">
+
+Analyze Another Document
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

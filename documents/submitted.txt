@@ -1,0 +1,5 @@
+Data Structures and Algorithms are important for software engineering.
+
+Rabin Karp algorithm is useful for pattern matching.
+
+Hashing improves search efficiency.
